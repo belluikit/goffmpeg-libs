@@ -100,7 +100,7 @@ Corresponding source:
            the media set's DLLs in shared/, which must be beside the executable
            or on PATH.
            The current lib/libgoffmpeg.* was built from goffmpeg commit
-           1d1cff5 by GitHub Actions run 43596834224.
+           21888d0 by GitHub Actions run 46220744009.
   Shared:  shared-audio/ was built by goffmpeg's 'make dist' (SET=audio)
            from goffmpeg commit 1d1cff5 by GitHub Actions run 43596834224.
            shared/ was built by 'make dist' (SET=media) from goffmpeg commit

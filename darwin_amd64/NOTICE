@@ -96,7 +96,7 @@ Corresponding source:
            no FFmpeg code: it loads the media set in shared/, looking beside
            itself and in ../shared.
            The current lib/libgoffmpeg.* was built from goffmpeg commit
-           1d1cff5 by GitHub Actions run 43596834224.
+           21888d0 by GitHub Actions run 46220744009.
   Shared:  shared/libavcodec-goffmpeg.63.dylib and shared-audio/ were built by
            goffmpeg's 'make dist' (SET=media and SET=audio) from goffmpeg
            commit 1d1cff5 by GitHub Actions run 43596834224. The other files in
