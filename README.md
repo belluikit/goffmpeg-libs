@@ -154,7 +154,10 @@ The license text is in [LICENSE](LICENSE). Each platform directory has a
 get the corresponding FFmpeg source.
 
 That source is [belluikit/ffmpeg](https://github.com/belluikit/ffmpeg), a
-mirror of FFmpeg, at the tag `goffmpeg-e2bc6d88cd`. LGPL-2.1 asks for the
+mirror of FFmpeg: `goffmpeg-e2bc6d88cd` is the revision above, and
+`goffmpeg-a045dc6ef2` is that revision with goffmpeg's eleven patches applied,
+one commit each. Each `NOTICE` says which of its libraries were built from
+which tag. LGPL-2.1 asks for the
 source to be offered from the same place as the binaries, and an upstream link
 alone depends on a repository we do not control keeping that commit. Every
 FFmpeg revision a published module was built from keeps its
